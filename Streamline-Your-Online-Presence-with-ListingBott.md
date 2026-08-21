@@ -8,6 +8,6 @@ Member of [marsx.dev](http://marsx.dev/) family
 
 Got a question or wanna say hi?
 
-I’m on Twitter: [@johnrushx](https://twitter.com/johnrushx)
+I’m on Twitter: [@johnrush](https://twitter.com/johnrush)
 
 
